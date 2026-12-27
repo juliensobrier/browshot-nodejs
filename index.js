@@ -189,7 +189,7 @@ Browshot.prototype.setBase = function(base = null) {
  * @return {String}   Return the API version.
  */
 Browshot.prototype.apiVersion = function() {
-	return require('./package').version.split('.', 2).join('.');
+	return require('./package.json').version.split('.', 2).join('.');
 }
 
 
